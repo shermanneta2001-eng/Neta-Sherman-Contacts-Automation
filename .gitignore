@@ -1,0 +1,21 @@
+# UiPath
+.local/
+.settings/
+.tmh/
+.objects/
+.project/
+*.tmh
+project.uiproj
+
+# Build output
+.nupkg/
+*.nupkg
+
+# Excel / Office lock and temp files
+~$*
+*.tmp
+
+# Windows / macOS
+Thumbs.db
+desktop.ini
+.DS_Store

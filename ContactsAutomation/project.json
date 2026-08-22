@@ -1,0 +1,67 @@
+{
+  "name": "ContactsAutomation",
+  "projectId": "a653a0e9-4172-4f63-a114-f1affcbd2bf1",
+  "description": "Contacts Automation - two alternative UiPath implementations (UI automation vs. Excel backend + VBA) of the same end-to-end process.",
+  "main": "Solution_A_UI_Automation.xaml",
+  "dependencies": {
+    "UiPath.Excel.Activities": "[2.11.4]",
+    "UiPath.IntegrationService.Activities": "[1.26.0]",
+    "UiPath.Mail.Activities": "[1.12.3]",
+    "UiPath.System.Activities": "[21.10.3]",
+    "UiPath.UIAutomation.Activities": "[21.10.4]"
+  },
+  "webServices": [],
+  "entitiesStores": [],
+  "schemaVersion": "4.0",
+  "studioVersion": "21.10.4.0",
+  "projectVersion": "1.0.0",
+  "runtimeOptions": {
+    "autoDispose": false,
+    "netFrameworkLazyLoading": false,
+    "isPausable": true,
+    "isAttended": false,
+    "requiresUserInteraction": true,
+    "supportsPersistence": false,
+    "workflowSerialization": "DataContract",
+    "excludedLoggedData": [
+      "Private:*",
+      "*password*"
+    ],
+    "executionType": "Workflow",
+    "readyForPiP": false,
+    "startsInPiP": false,
+    "mustRestoreAllDependencies": true,
+    "pipType": "ChildSession"
+  },
+  "designOptions": {
+    "projectProfile": "Developement",
+    "outputType": "Process",
+    "libraryOptions": {
+      "privateWorkflows": []
+    },
+    "processOptions": {
+      "ignoredFiles": []
+    },
+    "fileInfoCollection": [],
+    "saveToCloud": false
+  },
+  "expressionLanguage": "VisualBasic",
+  "entryPoints": [
+    {
+      "filePath": "Solution_A_UI_Automation.xaml",
+      "uniqueId": "8779b3f2-df4b-4e67-bb5f-c23bcc1ee10d",
+      "input": [],
+      "output": []
+    },
+    {
+      "filePath": "Solution_B_Excel_Backend.xaml",
+      "uniqueId": "c4f26958-6543-47cc-885a-d0e264479f2f",
+      "input": [],
+      "output": []
+    }
+  ],
+  "isTemplate": false,
+  "templateProjectData": {},
+  "publishData": {},
+  "targetFramework": "Windows"
+}

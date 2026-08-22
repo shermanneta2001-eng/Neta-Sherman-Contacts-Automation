@@ -1,0 +1,503 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Flowchart" VisualBasic.Settings="{x:Null}" sap:VirtualizedContainerService.HintSize="623.2,701.6" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:av="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:sc="clr-namespace:System.ComponentModel;assembly=System.ComponentModel.TypeConverter" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Runtime.InteropServices</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>UiPath.Excel.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.Excel</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Models.FilterBuilder</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Models</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Helpers.TypeDetailsCustomization</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Activities</x:String>
+      <x:String>UiPath.Platform.Activities</x:String>
+      <x:String>UiPath.CV</x:String>
+      <x:String>UiPath.Shared.ObjectLibrary</x:String>
+      <x:String>UiPath.CV.Activities</x:String>
+      <x:String>UiPath.CV.Activities.Interfaces</x:String>
+      <x:String>System.Numerics</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.Bcl.AsyncInterfaces</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization</AssemblyReference>
+      <AssemblyReference>System.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Workflow</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Core</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>UiPath.IntegrationService.Activities.Runtime</AssemblyReference>
+      <AssemblyReference>UiPath.CV</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.CV.Activities</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Flowchart DisplayName="Flowchart" sap:VirtualizedContainerService.HintSize="402.6666666666667,487.65666666666664" sap2010:WorkflowViewState.IdRef="Flowchart_1">
+    <Flowchart.Variables>
+      <Variable x:TypeArguments="x:String" Name="phone" />
+      <Variable x:TypeArguments="x:String" Name="email" />
+      <Variable x:TypeArguments="x:String" Name="googlePhone" />
+      <Variable x:TypeArguments="x:String" Name="lastName" />
+      <Variable x:TypeArguments="x:String" Name="firstName" />
+      <Variable x:TypeArguments="x:Int32" Name="rowIndex">
+        <Variable.Default>
+          <Literal x:TypeArguments="x:Int32" Value="2" />
+        </Variable.Default>
+      </Variable>
+      <Variable x:TypeArguments="x:Object" Name="outputvalue">
+        <sap:WorkflowViewStateService.ViewState>
+          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+            <x:String x:Key="SourceIdRef">InvokeVBA_1</x:String>
+            <x:String x:Key="SourcePropertyName">OutputValue</x:String>
+          </scg:Dictionary>
+        </sap:WorkflowViewStateService.ViewState>
+      </Variable>
+    </Flowchart.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+        <av:Point x:Key="ShapeLocation">270,2.5</av:Point>
+        <av:Size x:Key="ShapeSize">50,50</av:Size>
+        <av:PointCollection x:Key="ConnectorLocation">294.8,52.1 294.8,150.2 235.4,150.2</av:PointCollection>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <Flowchart.StartNode>
+      <x:Reference>__ReferenceID0</x:Reference>
+    </Flowchart.StartNode>
+    <FlowStep x:Name="__ReferenceID0" sap2010:WorkflowViewState.IdRef="FlowStep_1">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <av:Point x:Key="ShapeLocation">125,115</av:Point>
+          <av:Size x:Key="ShapeSize">110,70</av:Size>
+          <av:PointCollection x:Key="ConnectorLocation">180,185 180,185</av:PointCollection>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <ui:ExcelApplicationScope Password="{x:Null}" DisplayName="Excel Application Scope" sap:VirtualizedContainerService.HintSize="656.6666666666666,6086.666666666666" sap2010:WorkflowViewState.IdRef="ExcelApplicationScope_1" InstanceCachePeriod="3000" WorkbookPath="Contacts.xlsx">
+        <ui:ExcelApplicationScope.Body>
+          <ActivityAction x:TypeArguments="ui:WorkbookApplication">
+            <ActivityAction.Argument>
+              <DelegateInArgument x:TypeArguments="ui:WorkbookApplication" Name="ExcelWorkbookScope" />
+            </ActivityAction.Argument>
+            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="622.6666666666666,5976.666666666667" sap2010:WorkflowViewState.IdRef="Sequence_2">
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+              <ui:ExcelReadCell Cell="[&quot;A&quot; &amp; rowIndex.ToString]" DisplayName="Read Cell" sap:VirtualizedContainerService.HintSize="588.6666666666666,92" sap2010:WorkflowViewState.IdRef="ExcelReadCell_1" SheetName="Sheet1">
+                <ui:ExcelReadCell.Result>
+                  <OutArgument x:TypeArguments="x:String">[FirstName]</OutArgument>
+                </ui:ExcelReadCell.Result>
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+              </ui:ExcelReadCell>
+              <ui:ExcelReadCell Cell="[&quot;B&quot; &amp; rowIndex.ToString]" DisplayName="Read Cell" sap:VirtualizedContainerService.HintSize="588.6666666666666,92" sap2010:WorkflowViewState.IdRef="ExcelReadCell_2" SheetName="Sheet1">
+                <ui:ExcelReadCell.Result>
+                  <OutArgument x:TypeArguments="x:String">[lastName]</OutArgument>
+                </ui:ExcelReadCell.Result>
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+              </ui:ExcelReadCell>
+              <ui:ExcelReadCell Cell="[&quot;C&quot; &amp; rowIndex.ToString]" DisplayName="Read Cell" sap:VirtualizedContainerService.HintSize="588.6666666666666,92" sap2010:WorkflowViewState.IdRef="ExcelReadCell_4" SheetName="Sheet1">
+                <ui:ExcelReadCell.Result>
+                  <OutArgument x:TypeArguments="x:String">[email]</OutArgument>
+                </ui:ExcelReadCell.Result>
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+              </ui:ExcelReadCell>
+              <ui:ExcelReadCell Cell="[&quot;D&quot; &amp; rowIndex.ToString]" DisplayName="Read Cell" sap:VirtualizedContainerService.HintSize="588.6666666666666,92" sap2010:WorkflowViewState.IdRef="ExcelReadCell_3" SheetName="Sheet1">
+                <ui:ExcelReadCell.Result>
+                  <OutArgument x:TypeArguments="x:String">[phone]</OutArgument>
+                </ui:ExcelReadCell.Result>
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+              </ui:ExcelReadCell>
+              <ui:ExcelReadCell Cell="[&quot;E&quot; &amp; rowIndex.ToString]" DisplayName="Read Cell" sap:VirtualizedContainerService.HintSize="588.6666666666666,92" sap2010:WorkflowViewState.IdRef="ExcelReadCell_5" SheetName="Sheet1">
+                <ui:ExcelReadCell.Result>
+                  <OutArgument x:TypeArguments="x:String">[googlePhone]</OutArgument>
+                </ui:ExcelReadCell.Result>
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+              </ui:ExcelReadCell>
+              <If Condition="[String.IsNullOrWhiteSpace(firstName)]" sap:VirtualizedContainerService.HintSize="588.6666666666666,344.6666666666667" sap2010:WorkflowViewState.IdRef="If_2">
+                <If.Then>
+                  <TerminateWorkflow sap:VirtualizedContainerService.HintSize="450,92" sap2010:WorkflowViewState.IdRef="TerminateWorkflow_1" Reason="End of data" />
+                </If.Then>
+              </If>
+              <Sequence sap:VirtualizedContainerService.HintSize="588.6666666666666,4824.666666666667" sap2010:WorkflowViewState.IdRef="Sequence_3">
+                <Sequence.Variables>
+                  <Variable x:TypeArguments="x:String" Name="jobTitle" />
+                </Sequence.Variables>
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+                <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Use Application: תיבת דואר נכנס - netash@my.hit.ac.il - Outlook" sap:VirtualizedContainerService.HintSize="554.6666666666666,1143.3333333333333" sap2010:WorkflowViewState.IdRef="NApplicationCard_2" ScopeGuid="757f117a-852f-4878-b643-2ca1ae6f27d2" Version="V1">
+                  <uix:NApplicationCard.Body>
+                    <ActivityAction x:TypeArguments="x:Object">
+                      <ActivityAction.Argument>
+                        <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                      </ActivityAction.Argument>
+                      <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="520.6666666666666,814" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <uix:NClick ClickType="Single" DisplayName="Click 'פריט רשימה אנשים'" sap:VirtualizedContainerService.HintSize="486.6666666666667,191.33333333333334" sap2010:WorkflowViewState.IdRef="NClick_5" InteractionMode="Simulate" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="757f117a-852f-4878-b643-2ca1ae6f27d2" Version="V1">
+                          <uix:NClick.Target>
+                            <uix:TargetAnchorable DesignTimeRectangle="1859, 227, 72, 72" FriendlyName="'פריט רשימה אנשים'" FullSelectorArgument="&lt;uia cls='NetUIElement' name=' ' /&gt;&lt;uia cls='NetUIListView' /&gt;&lt;uia cls='NetUIListViewItem' name='אנשים' /&gt;" FuzzySelectorArgument="&lt;uia cls='NetUIElement' name=' ' /&gt;&lt;uia cls='NetUIListView' /&gt;&lt;uia cls='NetUIListViewItem' name='אנשים' role='פריט רשימה' automationid='' /&gt;" Guid="1d079543-c30b-402d-8287-7123641f2626" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAEwAAABMCAYAAADHl1ErAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAANTSURBVHhe7ZxBbtNAFIZ7mBwhN6FXKBcoFygnKFu6p3u6ptuyK2tgR5EAQdqqSYjTwKDf4knOb7vPb+yMZedF+pR4ZuLo//o8HleyD77M7oJTz/3vVcDrQF48wNnGhRlxYUZcmBEXZsSFGXFhRloJ+/mwCPMsC+vNJmz+/B00yIAsv+aLUs4iUcK+3t6HZbYu/ehYQDZk5NxRwm5u78LDKiv9yNhAxpsKaWZhOAx552Ol6vA0C9uH6hLmq6yU3yxs9fhY2vFYQVbObxbGOx07nN+FKXB+F6bA+V2YAud3YQqc34UpcH4XpsD5XZgC53dhCpzfhSlw/sEKe3d5GV6fneXgM/d3BecfnDDImU6nYTKZbIG2XYjj/IMS9vbiIpdzdPR8Sw4+ow19GMPfawPnH4yw6+sPuZCTk5elPgF9GIOx3BcL5x+MMMjAYfft+49Sn4A+jHlKqhXOPxhhTUWIWG6PhfMPRhgONZwRuZ3BGIzl9lg4/2CEeYUZ8TnsPx8/fQ5vzs/zQwnv2OYx4OrqfeOzJMZyXyycvzdhqIbj4xelBShAe1Ul7e06DDKeHR7mhw8qS6oK79hGO/qrpJ2evioJFtDH49vC+XsRhgqClLoFJtrRj3HSVqxI6ZNrSZnfpPqqRMfC+ZMLQxUhmLZEkOWBVJ9s471OCOZAjKmrzhg4f3JhEqpuchdELMZjGxN5XUUWkXlO+4M0hfMnF2ZZWMYG73ItxvmTC4utMAs4a+K7XSwvOH9yYbFzmJUmv9EEzp9cGIg5S1qBrFFUGGizDksN5+9FGIAcWTsxaI89FLuG8/ciDKd+kYVKkgUowLZI6/oyJwbOn1yYrJMgpq6K0C7i+pbG+ZMKk3+/NJmfivOcNnaXcP6kwpquwYQ2a7Gu4PxJheHCGFXD7U+B8fget6eC8ycVFrOYtFxK7QLOn1RYzGIS462Su4TzJxU2RDi/C1Pg/C5MgfO7MAXO78IUOL8LU+D8LkyB87swBc7vwhQ4vwtT4PxmYX6DqVHYXt3CnHVwCzNuHOcdj5XZYlnKbxaGRxPsQ5XhBvmqZ1eYhYHRP+hj3eGDPorM5suwyNajeZQMslQdhkVaCdtHXJgRF2bEhRlxYUZcmBEXZsSFGWFh/wAxYA9EZRUNOwAAAABJRU5ErkJggg==" InformativeScreenshot="36f86c63abeda23d08f3ea5408ec3e68.png" ScopeSelectorArgument="&lt;wnd app='outlook.exe' cls='rctrl_renwnd32' title='תיבת דואר נכנס - netash@my.hit.ac.il - Outlook' /&gt;" SearchSteps="Selector, FuzzySelector, Image" />
+                          </uix:NClick.Target>
+                        </uix:NClick>
+                        <uix:NClick ClickType="Single" DisplayName="Click 'איש קשר חדש'" sap:VirtualizedContainerService.HintSize="486.6666666666667,191.33333333333334" sap2010:WorkflowViewState.IdRef="NClick_4" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="757f117a-852f-4878-b643-2ca1ae6f27d2" Version="V1">
+                          <uix:NClick.Target>
+                            <uix:TargetAnchorable DesignTimeRectangle="680, 125, 191, 61" FriendlyName="'איש קשר חדש'" FullSelectorArgument="&lt;uia cls='MsoCommandBar' /&gt;&lt;uia cls='NetUIChunk' name='חדש' /&gt;&lt;uia automationid='NewItem' cls='NetUIRibbonButton' name='איש קשר חדש' /&gt;" FuzzySelectorArgument="&lt;uia cls='MsoCommandBar' /&gt;&lt;uia cls='NetUIChunk' name='חדש' /&gt;&lt;uia automationid='NewItem' cls='NetUIRibbonButton' name='איש קשר חדש' role='לחצן' check:fulltext='איש קשר חדש' /&gt;" Guid="15d25e58-2a65-4856-9d00-4dcc1f133c11" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAMMAAABBCAYAAABsBxB5AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAATkSURBVHhe7Zo9Tx1HFIb9Y/gJFJZ7IvfGroMLysSWaOK4QorjFpcxuEOijulRsGIJUSAaCiRKCsQ/gGKjd3UOGk5m7n7M5d5L8jzSEWK0Ozsze575WHjSAEDLk1gA8H8FGQAMZAAwkAHAQAYAAxkADGQAMJABwEAGAAMZAAxkADCQAcBABgADGQAMZAAwkAHAQAYAAxkADGQAMJABwEAGAAMZAAxkgJny/fvfzfv3vzbPnj1t49Wr1ebLl53m6uoqXjpzkAFmxtevf7YCvHz5ovn0aav5/PmP5t27X9qy16/XikJIlj4h0WpABpgJSlQl/YcPvzWXl5fNzc3NXRwe/tU8f/5D8/btz/G2Fl9FukJC1IAMMBO0NdKKEEXw2N3dbRP65OQk3jozkAFmghJdW6MogYckmcbsXsMgGba3t5ulpaXm6OjoXvn19XVbvrm5ea/84uKiLd/a2rq7tyvW19fv7t/f329/j9coVldX23r1jD7o2uXl5Xt16HfVv7e3Fy+v6qvo6u/Kykp7TV9q2uNjqGeenp7eXaO6vFz15PB7a1Gi64wQJUjjPyHDwcFBWx6TSsmscv3sSg6PVIY+9yih0xdcoiSVh+RKE6Kmr6JP2xUxiUvUtCftuxI/RbKofGNj4165My0Z9NVIh+UogMfx8XErgw7Z82IqMviAxqTUAKu8a/b2GSrOlKXnKWmVBP6iUoGGoHYpWXzFSBOq9OzavjqqV4mZqyvHNNoj4XOJ7eUucorGVuNTi2Z8JbsOy1EExZs3P7WH6NwXpfjVqBQz/ZpUeiEarDjj+PKtge5iqAyOnuEJVVrm+6BEilKVnl3b15TSM3KUrh3SntIsr/6rHkUqj2+1SqvGEJTk+nyqhNdh2Q/SWhEkwqRVIX41KkXtFqtaBi+LiezLdFy+c4yVQfjMOOmaPiih0hkw9+xp9DUl94wSuWuHtqckQ7o6ukASyleMPu3rg4SQDDGJp5HI02C0DJo1/HcNZJyZh8zYNTL0uaYPMVFq+9qnXTovxPtK1LZHxD4KP3Mo8X1rpZ9eR27rNAZ9MtXKoMRfW/uxPUwr9HcHF2TeQoySIYYGNHedf1npYpFliNG3r13tGroFqW1PCd9mSZx02yk5Sm0fiq8IityZQVsmSTFvIUbLoEHUi4wD5vvv3IxVYtFlGNPXSe1KtyDx4Fuitj05fNzT7ZSXTfrcOpSPH39vRdD5IIqQhgtxfn4eq5gJo2SIL8FRue8944w1iUWWoVRvV19L96ciDNmClOpzutqTo1Snl/ddtSahxFaCd/2NwVcISSN5UuJXo1LM/WuSXq4G3/e/Q1+yeCwyDOlr7v70oFq6r0SuviHtyZGr0xkjbA7/57yzs7N/JX8utDrobxIp8bBditot1igZSqEXPWbwFlmGUnT1NbbL+6j7+s7cKbXtyRHbmKIzjepU9N3K5VCCKlFj0pdCK4iunwfVMmiwlEjad47dYz4WGYb0NbZLPzWDd91XorY9OWIbI/6JNv69YgjauuzsbDe3t7e94tu3w/b6eTBIBuhPV6LB4oEMDwQyPD6Q4YFAhscHMjwQyPD4QAYAAxkADGQAMJABwEAGAAMZAAxkADCQAcBABgADGQAMZAAwkAHAQAYAAxkADGQAMJABwEAGAAMZAAxkADCQAcBABgDjHyE9rMl+9CvkAAAAAElFTkSuQmCC" InformativeScreenshot="8b9d3b78e33add14280311fa5303d442.png" ScopeSelectorArgument="&lt;wnd app='outlook.exe' cls='rctrl_renwnd32' title='אנשי קשר - netash@my.hit.ac.il - Outlook' /&gt;" SearchSteps="Selector, FuzzySelector, Image" />
+                          </uix:NClick.Target>
+                        </uix:NClick>
+                        <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="486.6666666666667,371.3333333333333" sap2010:WorkflowViewState.IdRef="CommentOut_1">
+                          <ui:CommentOut.Body>
+                            <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="450,266" sap2010:WorkflowViewState.IdRef="Sequence_12">
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                              <uix:NKeyboardShortcuts DelayBetweenShortcuts="{x:Null}" ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts" sap:VirtualizedContainerService.HintSize="416,206" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_6" ScopeIdentifier="757f117a-852f-4878-b643-2ca1ae6f27d2" Shortcuts="[d(hk)][d(ctrl)d(shift)]c[u(shift)u(ctrl)][u(hk)]" Version="V1">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                              </uix:NKeyboardShortcuts>
+                            </Sequence>
+                          </ui:CommentOut.Body>
+                        </ui:CommentOut>
+                      </Sequence>
+                    </ActivityAction>
+                  </uix:NApplicationCard.Body>
+                  <uix:NApplicationCard.TargetApp>
+                    <uix:TargetApp Area="58, 128, 1687, 807" FilePath="C:\Program Files\Microsoft Office\root\Office16\outlook.exe" IconBase64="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" InformativeScreenshot="e50b4d0a9680f82f886b02785258f21a.png" Selector="&lt;wnd app='outlook.exe' cls='rctrl_renwnd32' title='תיבת דואר נכנס - netash@my.hit.ac.il - Outlook'/&gt;" />
+                  </uix:NApplicationCard.TargetApp>
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                </uix:NApplicationCard>
+                <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Use Application: כרטיס איש קשר" sap:VirtualizedContainerService.HintSize="554.6666666666666,1149.3333333333333" sap2010:WorkflowViewState.IdRef="NApplicationCard_3" ScopeGuid="247c30c1-61bc-42d3-9e24-fc7b13a43d6d" Version="V1">
+                  <uix:NApplicationCard.Body>
+                    <ActivityAction x:TypeArguments="x:Object">
+                      <ActivityAction.Argument>
+                        <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                      </ActivityAction.Argument>
+                      <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="450,820" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'outlook.exe ‫ללא'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="416,254.66666666666666" sap2010:WorkflowViewState.IdRef="NTypeInto_6" ScopeIdentifier="247c30c1-61bc-42d3-9e24-fc7b13a43d6d" Text="[firstName.Trim() &amp; &quot; &quot; &amp; lastName.Trim()]" Version="V1">
+                          <uix:NTypeInto.Target>
+                            <uix:TargetAnchorable DesignTimeRectangle="1280, 208, 630, 75" FriendlyName="'outlook.exe ‫ללא'" Guid="e0d627ba-4f8e-41e2-842d-e1f93afef1c5" ImageBase64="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" InformativeScreenshot="0c776305acb59ed80830ec7332c2e8fe.png" ScopeSelectorArgument="&lt;wnd app='outlook.exe' cls='rctrl_renwnd32' title='* - איש קשר  ' /&gt;" SearchSteps="Image" TargetType="ImageBased" />
+                          </uix:NTypeInto.Target>
+                        </uix:NTypeInto>
+                        <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'outlook.exe ‫ללא'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="416,254.66666666666666" sap2010:WorkflowViewState.IdRef="NTypeInto_7" ScopeIdentifier="247c30c1-61bc-42d3-9e24-fc7b13a43d6d" Text="[email.Trim()]" Version="V1">
+                          <uix:NTypeInto.Target>
+                            <uix:TargetAnchorable DesignTimeRectangle="1115, 373, 790, 72" FriendlyName="'outlook.exe ‫ללא'" Guid="3a0ba211-ecc2-4170-adbd-eec752593a6b" ImageBase64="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" InformativeScreenshot="fedf037208535393ccc59c40c7853f37.png" ScopeSelectorArgument="&lt;wnd app='outlook.exe' cls='rctrl_renwnd32' title='* - איש קשר  ' /&gt;" SearchSteps="Image" TargetType="ImageBased" />
+                          </uix:NTypeInto.Target>
+                        </uix:NTypeInto>
+                        <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'נייד...'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="416,248" sap2010:WorkflowViewState.IdRef="NTypeInto_8" ScopeIdentifier="247c30c1-61bc-42d3-9e24-fc7b13a43d6d" Text="[phone.Trim()]" Version="V1">
+                          <uix:NTypeInto.Target>
+                            <uix:TargetAnchorable DesignTimeRectangle="374, 656, 491, 29" FriendlyName="'‏‏עריכה טלפון 4'" FullSelectorArgument="&lt;uia automationid='4100' cls='RichEdit20WPT' name='טלפון 4' /&gt;" FuzzySelectorArgument="&lt;uia automationid='4100' cls='RichEdit20WPT' name='טלפון 4' role='‏‏עריכה' /&gt;" Guid="2d188cdc-a3c9-4906-b6ac-ed704141b0cf" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAe8AAAAhCAYAAADwHCO9AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAAGaSURBVHhe7doxThtBGIZhX4P70AC3yQk4AS0SvgO5AlUqKiJwC1JEZ0iJq4k+SzsaR67N/NLzSF+zu/2rnd1VAwBKWf1/AQCY29F43zy8t6v1pp1dP7bVj19mZmZ2wqW/6XB6fMxBvF8/vtrF3Us7v31u90/b9va5G28DACeQ/qbD6XG6nD6PDuKdBy7Xm/ESAPCN0uX0edTjnVfzFB4AmEv6PB6h93jnbD2v6ADAXNLndHrR452P475xA8B80ud0etHjnb/bAIA5jZ0WbwAoQLwBoBjxBoBixBsAihFvAChGvAGgGPEGgGLEGwCKEW8AKEa8AaAY8QaAYsQbAIoRbwAoRrwBoBjxBoBixBsAijka77Prx/bn767fAADm8Pa523d60eN9td60n7+3/QYAMIf7p+2+04se75uH93Z++9xvAABzSJ/T6UWPd1zcvbTLoewAwPdKl9Pn0UG8Xz++9g+k8HlFzxk7AHBa6W86nB6ny+nz6CDei7ya52w9H8fzd5uZmZmdbulvOjwelY+OxhsAmJd4A0Ax/wAw+DJUdtnY9wAAAABJRU5ErkJggg==" InformativeScreenshot="b11d9f3864321803dbb6d5b9c049c704.png" ScopeSelectorArgument="&lt;wnd app='outlook.exe' cls='rctrl_renwnd32' title='‫ללא שם‬ - איש קשר  ' /&gt;" SearchSteps="Selector, FuzzySelector, Image">
+                              <uix:TargetAnchorable.Anchors>
+                                <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                  <uix:Target DesignTimeRectangle="913, 656, 203, 29" FriendlyName="'נייד...'" FullSelectorArgument="&lt;uia automationid='4374' cls='Button' name='נייד...' /&gt;" FuzzySelectorArgument="&lt;uia automationid='4374' cls='Button' name='נייד...' role='‏‏לחצן' check:fulltext='נייד...' /&gt;" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAM8AAAAhCAYAAAB+z/+tAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAAHmSURBVHhe7dzBasIwGMDxPVzepY/io/QgiCKIIIiHHgRBBEURROlJFBERQRHDN5KtuqRxc4Udpv8PfmBCu53+KBbzJgzDFJo3f4NhmMcmGM9ms5HhcCidTkfK5TKAL7Jx4jmfzzaaer0u0+lUVquVaK0BfHLimUwm10W/35ckSeR0OuVuAuDFU6vV5Hg8ynq9lkajQTjAN5x4xuOx/ag2GAxkPp/nLgZw48Sz3W6l3W5Lq9US89q/GMCNE4/5kqBardpN/0IALieebIN4gJ8RD1AQ8QAFEQ9QEPHg34viVJRSd5WUkkSnoqLYrtM4klRrZ23+TpxqUSqye5FSotM497++Ih48LRNVHCnROnX2TExaJ8F1RpWS3L0+4sHTCsVTSrQTi7++d10I8eBpEQ9QEPEABYXieRTx4KURD1AQ8eBlZM9rsucuv9kLIR68jFAUj+6F/DYe82zHf7hKPMAfcOIxv+epVCrEAzzAiceckGN+SWrOL9jtdrmLAdw48YxGI3t+Qa/Xs8dN+RcDuHHiMafnHA4HWS6X0mw27dlt/g0APjjxLBaL68K8A5lz2wgICHPiub4SkcvlYgMyJ4bOZjPZ7/e5m4FXdjeebEw03W7XHkeVfY0N4EM2wXgYhvl5iIdhCs47R+BzSS+6NF8AAAAASUVORK5CYII=" SearchSteps="Selector, FuzzySelector, Image" />
+                                </scg:List>
+                              </uix:TargetAnchorable.Anchors>
+                            </uix:TargetAnchorable>
+                          </uix:NTypeInto.Target>
+                        </uix:NTypeInto>
+                      </Sequence>
+                    </ActivityAction>
+                  </uix:NApplicationCard.Body>
+                  <uix:NApplicationCard.TargetApp>
+                    <uix:TargetApp Area="-255, 101, 1440, 906" FilePath="C:\Program Files\Microsoft Office\root\Office16\outlook.exe" IconBase64="iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAAIJSURBVGhD7ZbfK0RBHMX9g7JCeJE8eZPkffNzSaSQkPIu0RLLLkp+JdkViogHpGXZWr/t7ugMV3Nndu3cufdaW/Op0+3OfOd2zuzszBQVaTQajUbzjdfrJQWgOO/7BxT8d3SAfKMDROMvZGjukNT1r5LilgX6HJg9oO1/ga0Ae2d3pMK3RI3zQjv63UY5AGa4sisoGGeFfrd/CeUAw/NHguFMQp2bKAeo7fta87mEumz4/X4lsSgHKG1fFMxmEurcRDmAE7+AEygHwNbJm80k1LmJcoCbh+esW6gh9KPOTZQDgII+Bwwwwzh5a3pXqHE88S4z8/zuIisW2wHyjVKAnZMoneX6wTWye3rLd1PQjn7Uod4tLAW4jj2RhpF101pvHN0gqXTaVId3tLN1GIfxLPzSkBWLpQC8KUPB8KWpbjlyJdQYIZxGOkDkPCYYMoTD6uUtSevw/O2Qw3ecRDpArsvbROiY1uHJ97FiL3f80pAVi3SAprFNwQwrT1uA+CbDxNP2+x0J33ES6QBlHZkPLKvCAeckUgGwq/BG7OgjmaLf5ZeGrCwHANXdIcGIiqq6QyYDdpEO0Dy+JZhRUe/0vsmAXaQDJJ7fSc9UhJS0BgRTMsI4jI8/vpkM2EU6ALhPvJKZ7Qt6RSjvlPtTow71GIfxTmMpwH9EB8g3OQMUgLIH0Gg0Go1VPgFC4+ivWb6dcwAAAABJRU5ErkJggg==" InformativeScreenshot="452bad1ce1ad9d4b236972785e90f820.png" Selector="&lt;wnd app='outlook.exe' cls='rctrl_renwnd32' title='* - איש קשר  '/&gt;" />
+                  </uix:NApplicationCard.TargetApp>
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                </uix:NApplicationCard>
+                <uix:NApplicationCard AttachMode="ByInstance" CloseMode="[NAppCloseMode.IfOpenedByAppBrowser]" DisplayName="Use Browser Chrome: Google" sap:VirtualizedContainerService.HintSize="554.6666666666666,344.6666666666667" sap2010:WorkflowViewState.IdRef="NApplicationCard_5" InteractionMode="DebuggerApi" OpenMode="[NAppOpenMode.Always]" ScopeGuid="91224506-23bf-4ec4-baef-b21b814ceea0" Version="V1">
+                  <uix:NApplicationCard.Body>
+                    <ActivityAction x:TypeArguments="x:Object">
+                      <ActivityAction.Argument>
+                        <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                      </ActivityAction.Argument>
+                      <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="450,93.33333333333333" sap2010:WorkflowViewState.IdRef="Sequence_10">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                      </Sequence>
+                    </ActivityAction>
+                  </uix:NApplicationCard.Body>
+                  <uix:NApplicationCard.TargetApp>
+                    <uix:TargetApp Area="356, 108, 1244, 1017" BrowserType="Chrome" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAAQlSURBVFhHvVdbbJRVEObFIF6ffPNBVPRNjdKWB60RcRXtAwm10toHFCvGoA9GrQlBAwlFQS4J+FBaLMQ0bCuBVqxQUkDqpY1FYpaQNmgBtVCzu91e2H/Xvcx8Zn7/3ZzLsv1bG79kks058883Z87MnNl583yCme9g5hoiaiaiASIaI6K0J1FvrZmZq0XX/H7WYOYHiaiFiJLwCSJKENE+Zl5k2vMNALcQ0XYiypoEfkFEGSLaxswLTPtFwcwPENEF0+BsQUQhZr7f5CkIZn6UiCKmEUH22gic1s8x8e6biL74HMKBJQg/U4boygDG33kDzoG9yI78YX7mgojCAB4x+TR4J7fIs6NXMbnxA4SXlSL8dElxWVaKyY/ed78xIU7cMBLMfGuhsCdPdCHyQrlNNI1EKp7E36dPmOZy12HnhCScqewc3G8ZnolMbd1omnRBRFs1cq/UtGyXk5sGcxKrq0a8aTeSXx9GsusI4k17EHu9Riff0QAwqybzkOrQrkLqXFWQZIs8/4RFPFa7Aqmz/aqqhtRAH6KrKnB9z6fmlgVpWi45gDvNJhPf9ZZFPr7uFfDUlKpWEOzEzaWCICKHmW+X8NeoG5wYRqZ7Pibr78mTS8nRRExVmxMw80sS/mZ1kS43INNzkyvO7rsQWb4YyeNHVZU5AxE1igMD6mL250DeAZHU4YVAJqOqzBmIqF8cGFMXM713aw5kz1er2xaWbo77ltMX9INIYxIH0upi5uR8zQH6bYO6bcEkKSatP2hU4kDqf3Wg5UxK+zbnQFRdtK4gtErdtmCSFJP2fisC7hXoSXjuWc2Bkd6HkKaZJ+GlMFkOnBm0csBNQqMMP86TH+1aiMeDK9Ax3KOq+EKwL205MDqht2a3DGWGUxc5cRmJngVo6HgMi4MrXQl0vIpoclxVK4rrSUblLkcjX92YMNWkEVW5w6bMcOrGzr5NefKc1Ha/h4nU9K04nQXqDyat07fZ9+8AuC33GO1TN6/Fwyg/9LLlRMVXa9F79ayqquHi+BWs6Qxi6eZJjVyikUhZ4d+rPseL5IlUFY5d6bUcyEnlN29j+7kWtF88hi9/PY7PQq14rWc9SoKV7n7Z/no89cmfeQe+G9LnWil9Zr4v74AXhW2aFoAvhjotcr9S0roa5Tt+smpfQERbNHKBN4afN5W7f/8e5YdqLYLppKytCk2hTtOckP8C4GaT34VMKd70qmHUiWD9jztR2vZviKeTtac+xGBs2DQj5H8BuNfk1SCjcyEnBJKcBwaPYN23m7C8sw5L2qvckwY61qDu5AY3F4Zil8zPXAg5Mz9s8hWEF4mQaWS28MJe/OQmZHSW6dWsjpnA++O65YZ37gdeNOQfsTQOXxBdqXOr1P4LZICUGU76tzwikifynHoiv2WtUdprvsP5wD+h4X82yHrydwAAAABJRU5ErkJggg==" InformativeScreenshot="458c5f2f2a88146671353c30267398e1.png" Selector="&lt;html app='chrome.exe' title='Google'/&gt;" Url="[&quot;https://www.google.com/search?q=&quot; &amp; Uri.EscapeDataString(firstName.Trim() &amp; &quot; &quot; &amp; lastName.Trim())]" />
+                  </uix:NApplicationCard.TargetApp>
+                </uix:NApplicationCard>
+                <If Condition="[String.IsNullOrWhiteSpace(googlePhone)]" sap:VirtualizedContainerService.HintSize="554.6666666666666,1082" sap2010:WorkflowViewState.IdRef="If_1">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <If.Then>
+                    <Assign sap:VirtualizedContainerService.HintSize="535.3333333333334,144.66666666666666" sap2010:WorkflowViewState.IdRef="Assign_1">
+                      <Assign.To>
+                        <OutArgument x:TypeArguments="x:String">[jobTitle]</OutArgument>
+                      </Assign.To>
+                      <Assign.Value>
+                        <InArgument x:TypeArguments="x:String">לא קיים בגוגל</InArgument>
+                      </Assign.Value>
+                    </Assign>
+                  </If.Then>
+                  <If.Else>
+                    <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="535.3333333333334,775.3333333333334" sap2010:WorkflowViewState.IdRef="Sequence_8">
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                      <ui:IfElseIf DisplayName="Else If" sap:VirtualizedContainerService.HintSize="501.3333333333333,715.3333333333334" sap2010:WorkflowViewState.IdRef="IfElseIf_1">
+                        <ui:IfElseIf.ConditionBlocks>
+                          <sc:BindingList x:TypeArguments="ui:IfElseIfBlock" AllowEdit="True" AllowNew="True" AllowRemove="True" RaiseListChangedEvents="True">
+                            <ui:IfElseIfBlock BlockType="If" Condition="[phone.Trim() = googlePhone.Trim()]">
+                              <ui:IfElseIfBlock.Then>
+                                <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="450,227.33333333333334" sap2010:WorkflowViewState.IdRef="Sequence_6">
+                                  <sap:WorkflowViewStateService.ViewState>
+                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                    </scg:Dictionary>
+                                  </sap:WorkflowViewStateService.ViewState>
+                                  <Assign sap:VirtualizedContainerService.HintSize="416,167.33333333333334" sap2010:WorkflowViewState.IdRef="Assign_2">
+                                    <Assign.To>
+                                      <OutArgument x:TypeArguments="x:String">[jobTitle]</OutArgument>
+                                    </Assign.To>
+                                    <Assign.Value>
+                                      <InArgument x:TypeArguments="x:String">הטלפון בגוגל תואם</InArgument>
+                                    </Assign.Value>
+                                  </Assign>
+                                </Sequence>
+                              </ui:IfElseIfBlock.Then>
+                            </ui:IfElseIfBlock>
+                            <ui:IfElseIfBlock BlockType="Else">
+                              <ui:IfElseIfBlock.Then>
+                                <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="450,227.33333333333334" sap2010:WorkflowViewState.IdRef="Sequence_7">
+                                  <sap:WorkflowViewStateService.ViewState>
+                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                    </scg:Dictionary>
+                                  </sap:WorkflowViewStateService.ViewState>
+                                  <Assign sap:VirtualizedContainerService.HintSize="416,167.33333333333334" sap2010:WorkflowViewState.IdRef="Assign_3">
+                                    <Assign.To>
+                                      <OutArgument x:TypeArguments="x:String">[jobTitle]</OutArgument>
+                                    </Assign.To>
+                                    <Assign.Value>
+                                      <InArgument x:TypeArguments="x:String">הטלפון בגוגל אינו תואם</InArgument>
+                                    </Assign.Value>
+                                  </Assign>
+                                </Sequence>
+                              </ui:IfElseIfBlock.Then>
+                            </ui:IfElseIfBlock>
+                          </sc:BindingList>
+                        </ui:IfElseIf.ConditionBlocks>
+                      </ui:IfElseIf>
+                    </Sequence>
+                  </If.Else>
+                </If>
+                <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Use Application: כרטיס איש קשר" sap:VirtualizedContainerService.HintSize="554.6666666666666,1013.3333333333334" sap2010:WorkflowViewState.IdRef="NApplicationCard_4" ScopeGuid="594ffe61-6433-40db-a024-25c8376a7e17" Version="V1">
+                  <uix:NApplicationCard.Body>
+                    <ActivityAction x:TypeArguments="x:Object">
+                      <ActivityAction.Argument>
+                        <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                      </ActivityAction.Argument>
+                      <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="450,693.3333333333334" sap2010:WorkflowViewState.IdRef="Sequence_9">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <uix:NClick ClickType="Single" DisplayName="Click 'תפקיד'" sap:VirtualizedContainerService.HintSize="416,191.33333333333334" sap2010:WorkflowViewState.IdRef="NClick_3" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="594ffe61-6433-40db-a024-25c8376a7e17" Version="V1">
+                          <uix:NClick.Target>
+                            <uix:TargetAnchorable DesignTimeRectangle="1134, 294, 237, 19" FriendlyName="'תפקיד'" FullSelectorArgument="&lt;uia automationid='4515' cls='Static' name='תפקיד' /&gt;" FuzzySelectorArgument="&lt;uia automationid='4515' cls='Static' name='תפקיד' role='‏‏טקסט' check:fulltext='תפקיד' /&gt;" Guid="5c88f353-10e4-4dd8-88cb-cc2f1f450689" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAPEAAAAXCAYAAADa1qmWAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAAFBSURBVHhe7drRbYMwEIDhTMseHoQ1vAZjMMZVsYHg851VKFV16v9JPMQQw8sPicVLAIT20gMAYiFiIDgiBoIjYiA4IgaCI2IgOCIGgiNi/HtrTjJN02CbZZFVcqqfU173bx5j5jYvn5Msc79/286HjY6r19EjYsBR4k5Z9mSPMSem1hb4XmiJM8nR/26L9nNjKIMy67iPc/dzEDHgsCKu0X0nYnWsF3HZNanz2BGXPe9j1Q4iBhyPRrxmSU7E/Zx+xNY1ETHgsIJpg1M/mZXm+yViO8zLEaubCBEDDjPixijiGuL5v26zgNYtehEx8LifRGzF5iJi4HfcjniwiGW5srBFxMAFdyK2IhspAevgB4tg1vxEDDguR/yOz3p8FvXpOn6B4/TyiDMPEQOP6p/Ef4GIgduIGAiOiAE8gIiB4L4Azj5mYVKcs3YAAAAASUVORK5CYII=" InformativeScreenshot="0450d040b406f83cbc45c7cabb190e01.png" ScopeSelectorArgument="&lt;wnd app='outlook.exe' cls='rctrl_renwnd32' title='* - איש קשר  ' /&gt;" SearchSteps="Selector, FuzzySelector, Image" />
+                          </uix:NClick.Target>
+                        </uix:NClick>
+                        <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into '‏‏עריכה תפקיד'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="416,254.66666666666666" sap2010:WorkflowViewState.IdRef="NTypeInto_9" ScopeIdentifier="594ffe61-6433-40db-a024-25c8376a7e17" Text="[jobTitle]" Version="V1">
+                          <uix:NTypeInto.Target>
+                            <uix:TargetAnchorable DesignTimeRectangle="779, 280, 611, 43" FriendlyName="'outlook.exe ‫ללא'" Guid="9e27ac4f-41cc-4d47-8def-23a542adef3d" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAmMAAAArCAYAAAA0XI9VAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAAMESURBVHhe7d0xbuJQFAXQrJZ9sBBWkBKJHkGfnhqJFZD2j54JjDHG9rf/xJlwjvQKbDBUVxfzbd5Sj8PhkLbbbXMzADWRk5GXALnemhva7Ha7agB4JCOBKQaVsfP5XAVNfPM7Ho/VY4BXFjkYeRi5GPkoF4GxBpWxqzgFv9/v03q9Tu/v78YY87ITORh56KdJYKqsMgYAQFnKGADAjJQxAIAZKWMAADNSxgAAZpRVxlxNaYwxl3E1JVDKoDLmPmMA99xnDChlUBlzd2mA52QkMEVvGfPflAD9/DclMFZvGYs1EXEqHoDnIicjLwFy9ZaxWKRqLQRAt8jJyEuAXL1lLK4aAqCfvATGUMYACpGXwBjKGEAh8hIYQxkDKEReAmMoYwCFyEtgDGUMoBB5CflOm2VaLBYds0of6ZQ2y8vj5eZ0feVtW+usPv6+ycfqcf/X1J/W9bzL5/g3lDGAQuQllFOVtOUmXavXbdugUvRV1K5NqypZy3TrcVdf5etvwas2plWzpN3eu+UYBShjAIXISyinrYxdytOQMtZ47rMyVu1aNN6nvYxVe+K5bTsmUsYACpGXUE7RMnbapOWTMvZ4zOdlrPUzFaCMARQiL6Gc1uJzV5waP0U23L2+KmPtBSu7jA0tgxmUMYBC5CWU01rG7nSVsUuhqq8Fu7tQ4GFxvzIG8CvISyhnShnLKk3KGMDvIS+hnNFlrGOxfpucBfzKGMAPJy+hnDFlLLcsVUWsWdw6FvvnHn8oZQygEHkJ5WSXsShRbaezKpezXd03cq3dRPbJcZQxgB9OXsJ3ejwz9r9SxgAKkZfwnV6ojK3X6/T5+dncDEDN+Xyu8hL4Li9Uxvb7fToej83NANRETkZeAuTqLWOHwyFtt9vmZgBqIicjLwFy9ZaxsNvtqgHgkYwEphhUxmItRARNfPOLU/HxGOCVRQ5GHkYuRj7KRWCsQWXsKk7Bx5qIWKQaVw0ZY8yrTuRg5KGfJoGpssoYAABlKWMAADNSxgAAZqSMAQDMSBkDAJjRH45xGFFpkHXDAAAAAElFTkSuQmCC" InformativeScreenshot="7d06cdc00816672a4ff00fd01ea55ad2.png" ScopeSelectorArgument="&lt;wnd app='outlook.exe' cls='rctrl_renwnd32' title='* - איש קשר  ' /&gt;" SearchSteps="Image" TargetType="ImageBased">
+                              <uix:TargetAnchorable.Anchors>
+                                <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                  <uix:Target DesignTimeRectangle="787, 289, 333, 29" FriendlyName="'‏‏עריכה תפקיד'" FullSelectorArgument="&lt;uia automationid='4480' cls='RichEdit20WPT' name='תפקיד' /&gt;" FuzzySelectorArgument="&lt;uia automationid='4480' cls='RichEdit20WPT' name='תפקיד' role='‏‏עריכה' /&gt;" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAVEAAAAhCAYAAABgI5g3AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAAFCSURBVHhe7d1BjoJAFEVR978Vh66A6CocuwWZlnndgQAW0e4/5JzkD0TGN1WQUKcGwL+dthcA+F43ovf7vd1ut3a5XNr5fDbGmMNOOpgepos9q4g+n892vV7bMAzt8Xj8/AY4snQwPUwX08dtF1cRzQ0ZAN71GjlHNEvVlBaAfenkcms/RzR7/ixZAdiXTqaXkzmieXi63esDsJZOppeTOaJ5CwXAZ8teiijAH4koQIGIAhSIKECBiAIUiChAgYgCFIgoQIGIAhSIKECBiAIUiChAgYgCFIgoQIGIAhSIKEBBN6L5UvM4jvMfALzb/bK9M5YAPts9Y8lpnwCf7Z72Gb0zlQH41WvkKqLZ6+eGlDZLVqd/AkeXDqaH6WL6uO3iKqKTLFWz58/D07yFMsaYo046mB4ut/BL3YgC8B0RBSh4AUAhZHbp9Hz/AAAAAElFTkSuQmCC" SearchSteps="Selector, FuzzySelector, Image" />
+                                </scg:List>
+                              </uix:TargetAnchorable.Anchors>
+                            </uix:TargetAnchorable>
+                          </uix:NTypeInto.Target>
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </uix:NTypeInto>
+                        <uix:NClick ClickType="Single" DisplayName="Click 'שמור וסגור'" sap:VirtualizedContainerService.HintSize="416,184.66666666666666" sap2010:WorkflowViewState.IdRef="NClick_1" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="594ffe61-6433-40db-a024-25c8376a7e17" Version="V1">
+                          <uix:NClick.Target>
+                            <uix:TargetAnchorable DesignTimeRectangle="1240, 125, 165, 61" FriendlyName="'שמור וסגור'" FullSelectorArgument="&lt;uia cls='MsoCommandBar' /&gt;&lt;uia cls='NetUIChunk' name='פעולות' /&gt;&lt;uia automationid='SaveAndClose' cls='NetUIRibbonButton' name='שמור וסגור' /&gt;" FuzzySelectorArgument="&lt;uia cls='MsoCommandBar' /&gt;&lt;uia cls='NetUIChunk' name='פעולות' /&gt;&lt;uia automationid='SaveAndClose' cls='NetUIRibbonButton' name='שמור וסגור' role='לחצן' check:fulltext='שמור וסגור' /&gt;" Guid="2c66d918-b26d-4b47-8cd1-0d40f622317c" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAKkAAABBCAYAAACqwoTAAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAASdSURBVHhe7Zo9axRRFIb9JVZp7LeQNFb5B7EV0wRsJEg6u4CVhWxjYXbTGsFGExsTWEw0EERwEUHUiIhBMVjZJcXIO3CWsyfnzkd2Z3N03wcOmTk7c+/M3OfeOx+5kBESnAs2QUg0KCkJDyUl4aGkJDyUlISHkpLwUFISHkpKwkNJSXgoKQkPJSXhoaQkPJSUhIeSkvBQUhIeSkrCQ0lJeCgpcVlb644t9vZe2eJrQUmJy+zs5bEFRB0FSkpcINfq6oPs+Ph4pKCkpDHqSPqo/ytr3e9nWx9/n/qNkpLGqCvppfbb7Mrqu+z9jz+UlEyGOpIWiUpJSWOkJMWUfvv51+zWsy+n4urDD9nFu2+GRKWkpDE8SSEiJKwS915+p6SkWaykN558zqdzjKL2vlPi2uNPuaB3et8GOUpKGqPb7WS7uzvZyclJLiVG0e7rn/m6jZSgYSRtt9tZq9XKZmZmBoH1xcXFbH19fWhb5PD73Nxc1u/3B/nNzc2h/ZeXl7ODg4NT+xUFtkE5llSdHuM4F6wjv7+/n+dxLrpMrOM3S6fTGeynOTo6yvMrKytDeVwf5HHM5wkkhZgQFKOsHV1DSFom0Pz8fH6h7bZoTEEayO5XtQ67n9Rn99V1epTVU+VcpMNhWyu8DitjStJer5fnbSeReryOWQWIA4FGCSAjqR1BQ0nqgV6OiyeNZC8wGhB5D+wrv+sGwzJyaEwLxEFjyn7e6FJUZxFnORcZTRF6VsBfjIjIQ3JNSlKcC/J2FkC5yOsZpw4iKe47l5ZuDpZTobeRZSCSpiKspAIurNcgMgqlkFEC4glFkgqQVQTRoykoq7OMOucCkUVQDzlGTUpSdA47A8gtgJ5t6iKSQiSIJ8up0NvIMvjnJQW4wLjQGq9hNZ6QXs4j1dhldVah6rmkRj/BO8ainD1n6cR2VK/DuCTFAxaWiyK8pF4jejmNJ6SX85DtmpDUKyOVs6OfpkhI5DCFyzo6hZ0VUrNFHcYlKf4ND2UVRfh/1Us1os1p5H7LCunlLBEkxXpqqgdFktrQtzx6O+++uw7jknQShJNUN5a950IO+xbhCQCK6qyKV4bNyb1rUWfyjlGfN0ZP71WVlO2NrnWhpArbiKkc0K9vZBvdGPIknbrXa/LBCXhl2JycgxVMUyRpaj/k5Q2DHV3Pgicp/qZCnuinWlJpXDQEJPTeA8o7Q2yDvBax7BWUV2ddvDJsTl4x2U6i8YT0cvJqTcq012MUPEmrxNRKagUF8kXFfmnRDeaFfZkv2DrPgleGzaF++9Bkj1HCkzQV0jHHhZa0bkydpJBSpjHbCPLVxoLGtZ8bUabdX+MdR128MmwOy/ahyQonUSYpzg/l41WT1/FGwZPUTvE6dnZe/L+Skph4ktqpXQfEpKRkoqQk1TKm8pSUTASR9PDwMCljKk9JyUTY3t7KRVtYuD4Q1cpIScm5s7HxdOi+s25MCko65WBEtd/aq8akoKQkPJSUhIeSkvBQUhIeSkrCQ0lJeCgpCQ8lJeGhpCQ8lJSEh5KS8FBSEh5KSsJDSUl4KCkJDyUl4aGkJDyUlISHkpLw/AUsWBFOeppg4AAAAABJRU5ErkJggg==" InformativeScreenshot="d8eca2c06bc00867a2168a64117a6b5e.png" ScopeSelectorArgument="&lt;wnd app='outlook.exe' cls='rctrl_renwnd32' title='* - איש קשר  ' /&gt;" SearchSteps="Selector, FuzzySelector, Image" />
+                          </uix:NClick.Target>
+                        </uix:NClick>
+                      </Sequence>
+                    </ActivityAction>
+                  </uix:NApplicationCard.Body>
+                  <uix:NApplicationCard.TargetApp>
+                    <uix:TargetApp Area="164, 102, 1440, 906" FilePath="C:\Program Files\Microsoft Office\root\Office16\outlook.exe" IconBase64="iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAAIJSURBVGhD7ZbfK0RBHMX9g7JCeJE8eZPkffNzSaSQkPIu0RLLLkp+JdkViogHpGXZWr/t7ugMV3Nndu3cufdaW/Op0+3OfOd2zuzszBQVaTQajUbzjdfrJQWgOO/7BxT8d3SAfKMDROMvZGjukNT1r5LilgX6HJg9oO1/ga0Ae2d3pMK3RI3zQjv63UY5AGa4sisoGGeFfrd/CeUAw/NHguFMQp2bKAeo7fta87mEumz4/X4lsSgHKG1fFMxmEurcRDmAE7+AEygHwNbJm80k1LmJcoCbh+esW6gh9KPOTZQDgII+Bwwwwzh5a3pXqHE88S4z8/zuIisW2wHyjVKAnZMoneX6wTWye3rLd1PQjn7Uod4tLAW4jj2RhpF101pvHN0gqXTaVId3tLN1GIfxLPzSkBWLpQC8KUPB8KWpbjlyJdQYIZxGOkDkPCYYMoTD6uUtSevw/O2Qw3ecRDpArsvbROiY1uHJ97FiL3f80pAVi3SAprFNwQwrT1uA+CbDxNP2+x0J33ES6QBlHZkPLKvCAeckUgGwq/BG7OgjmaLf5ZeGrCwHANXdIcGIiqq6QyYDdpEO0Dy+JZhRUe/0vsmAXaQDJJ7fSc9UhJS0BgRTMsI4jI8/vpkM2EU6ALhPvJKZ7Qt6RSjvlPtTow71GIfxTmMpwH9EB8g3OQMUgLIH0Gg0Go1VPgFC4+ivWb6dcwAAAABJRU5ErkJggg==" InformativeScreenshot="7bb20be1d1df9fe5f58ce103032d5162.png" Selector="&lt;wnd app='outlook.exe' cls='rctrl_renwnd32' title='* - איש קשר  '/&gt;" />
+                  </uix:NApplicationCard.TargetApp>
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                </uix:NApplicationCard>
+              </Sequence>
+              <ui:InvokeVBA CodeFilePath="WriteDate.txt" DisplayName="Invoke VBA" EntryMethodName="WriteDate" EntryMethodParameters="[New List(Of String) From {rowIndex.ToString}]" sap:VirtualizedContainerService.HintSize="588.6666666666666,120" sap2010:WorkflowViewState.IdRef="InvokeVBA_1" OutputValue="[outputvalue]" />
+              <Assign sap:VirtualizedContainerService.HintSize="588.6666666666666,167.33333333333334" sap2010:WorkflowViewState.IdRef="Assign_4">
+                <Assign.To>
+                  <OutArgument x:TypeArguments="x:Int32">[rowIndex]</OutArgument>
+                </Assign.To>
+                <Assign.Value>
+                  <InArgument x:TypeArguments="x:Int32">[rowIndex + 1]</InArgument>
+                </Assign.Value>
+              </Assign>
+            </Sequence>
+          </ActivityAction>
+        </ui:ExcelApplicationScope.Body>
+        <sap:WorkflowViewStateService.ViewState>
+          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+          </scg:Dictionary>
+        </sap:WorkflowViewStateService.ViewState>
+      </ui:ExcelApplicationScope>
+      <FlowStep.Next>
+        <x:Reference>__ReferenceID0</x:Reference>
+      </FlowStep.Next>
+    </FlowStep>
+  </Flowchart>
+</Activity>

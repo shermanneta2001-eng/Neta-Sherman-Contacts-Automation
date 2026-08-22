@@ -1,0 +1,15 @@
+{
+  "$schema": "https://cloud.uipath.com/draft/2024-12/entry-point",
+  "entryPoints": [
+    {
+      "filePath": "Solution_A_UI_Automation.xaml",
+      "uniqueId": "8779b3f2-df4b-4e67-bb5f-c23bcc1ee10d",
+      "type": "process"
+    },
+    {
+      "filePath": "Solution_B_Excel_Backend.xaml",
+      "uniqueId": "c4f26958-6543-47cc-885a-d0e264479f2f",
+      "type": "process"
+    }
+  ]
+}
