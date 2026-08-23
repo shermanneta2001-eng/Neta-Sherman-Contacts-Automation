@@ -77,9 +77,8 @@ Neta-Sherman-Contacts-Automation/
 │   ├── project.json
 │   ├── Solution_A_UI_Automation.xaml
 │   ├── Solution_B_Excel_Backend.xaml
-│   ├── WriteDate.txt              the VBA macro
-│   ├── Contacts.xlsx              sample data
-│   └── .screenshots/              captured element images for selectors
+│   ├── WriteDate.vba              the VBA macro
+│   └── Contacts.xlsx              sample data
 └── docs/
     ├── SOLUTION_DESIGN.md         algorithm, loop mechanism, per-solution build
     ├── ROADMAP.md                 status, test plan, possible extensions
